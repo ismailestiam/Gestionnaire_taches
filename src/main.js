@@ -1,4 +1,6 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+import router from './router'
 
-createApp(App).mount('#app')
+// Créer l'application Vue et utiliser le router
+createApp(App).use(router).mount('#app')
